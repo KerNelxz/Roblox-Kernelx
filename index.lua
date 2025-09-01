@@ -6,7 +6,7 @@ local playerName = game.Players.LocalPlayer.Name
 
 -- สร้าง label แสดงชื่อผู้เล่น
 Section:NewLabel("ชื่อผู้เล่น: " .. playerName)
-Section:NewKeybind("KeybindText", "KeybindInfo", Enum.KeyCode.F, function()
+Section:NewKeybind("KeybindText", "KeybindInfo", Enum.KeyCode.F1, function()
 	Library:ToggleUI()
 end)
 Section:NewButton("Discord", "Discord Link", function()
